@@ -117,3 +117,20 @@ footer .links a:hover{color:var(--link-hover);text-decoration:underline}
   .lede{font-size:17px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Footer links: centre each link vertically. Burmese glyphs sit higher than Latin ones, which made the row look tilted. */
+footer .links{align-items:center}
+footer .links a{display:inline-flex;align-items:center;min-height:34px;line-height:1.3}
+footer .links a:lang(my),footer .links a [lang="my"]{line-height:1.3;padding-top:3px}
+
+/* Step cards: the title is a heading, the body is quieter, so they no longer look alike. */
+.steps b{font:500 23px/1.25 var(--serif);color:var(--green);margin-bottom:8px}
+.steps b:lang(my){font:600 18px/1.7 'Noto Serif Myanmar',serif}
+.steps li > span{color:var(--muted)}
+@media (prefers-color-scheme:dark){.steps b{color:#CFE3C4}}
+/* Burmese step titles: English words (Planner, Home Screen) use the site serif, not a system fallback. */
+.steps b:lang(my){font-family:'Cormorant Garamond','Noto Serif Myanmar',Georgia,serif;font-size:19px;font-synthesis-weight:none}
+/* Footer: line up on the text baseline; the Burmese name is set a touch smaller so its glyphs sit level with the English links. */
+footer .links{align-items:baseline}
+footer .links a{display:inline-block;min-height:0;line-height:1.6;padding-top:0}
+footer .links a:lang(my){font-size:14.5px;position:relative;top:-1px}
