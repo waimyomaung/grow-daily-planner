@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Grow Daily Planner">
+  <!-- Grow Daily Planner (by ဘဝနေနည်း အနုပညာ): primary logo, G1.
+       Fonts: Cormorant Garamond 500 / 500 italic (bundled in design/fonts). Fonts are set with inline style so page CSS
+       (e.g. the Burmese :lang(my) font rule) can't override them. Outline the text before sending to a printer or designer. -->
+  <circle cx="100" cy="100" r="96" fill="#2F5D3A"/>
+  <text x="100" y="96" text-anchor="middle" fill="#FFFDF7" style="font-family:'Cormorant Garamond',Georgia,serif;font-style:normal;font-weight:500;font-size:34px;letter-spacing:0">Grow</text>
+  <text x="100" y="128" text-anchor="middle" fill="#E9D3A6" style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:34px;letter-spacing:0">Daily</text>
+</svg>
